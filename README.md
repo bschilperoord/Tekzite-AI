@@ -4,7 +4,7 @@ Tekzite AI is een lokaal AI-systeem voor Nederlandstalige kennisvragen, met neur
 
 ## Download
 
-- [V49.4 Full – Windows x64](https://github.com/bschilperoord/Tekzite-AI/releases/tag/v49.4.0-full): inclusief kennisdatabase en getrainde gewichten.
+[Download Tekzite AI voor Windows x64](https://github.com/bschilperoord/Tekzite-AI/releases/latest), inclusief kennisdatabase en getrainde gewichten.
 
 ## Functies
 
@@ -15,13 +15,13 @@ Tekzite AI is een lokaal AI-systeem voor Nederlandstalige kennisvragen, met neur
 
 ## Gebruik
 
-Pak voor de Full-editie het volledige ZIP-bestand uit en open PowerShell in de uitgepakte map.
+Pak het volledige ZIP-bestand uit en open PowerShell in de uitgepakte map.
 
 ```powershell
 .\Tekzite.exe --chat --offline
 ```
 
-Voor online chat laat je `--offline` weg. Gebruik `--help` voor alle beschikbare opties. De Starter-editie kan rechtstreeks worden geopend.
+Voor online chat laat je `--offline` weg. Gebruik `--help` voor alle beschikbare opties.
 
 Antwoorden kunnen onjuist zijn; controleer belangrijke informatie aan de hand van de bronnen.
 
