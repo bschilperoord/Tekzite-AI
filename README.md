@@ -5,7 +5,6 @@ Tekzite AI is een lokaal AI-systeem voor Nederlandstalige kennisvragen, met neur
 ## Download
 
 - [V49.4 Full – Windows x64](https://github.com/bschilperoord/Tekzite-AI/releases/tag/v49.4.0-full): inclusief kennisdatabase en getrainde gewichten.
-- [V49.4 Starter – Windows x64](https://github.com/bschilperoord/Tekzite-AI/releases/tag/v49.4.0-starter): startmodel met voorbeeldkennis.
 
 ## Functies
 
